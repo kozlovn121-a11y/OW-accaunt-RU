@@ -4,7 +4,7 @@
 
 **Личная коллекция аккаунта**
 
-![Легендарные облики](https://img.shields.io/badge/Легендарные%20облики%20героев-166-F99E1A?style=for-the-badge&labelColor=1F1F1F)
+![Легендарные облики](https://img.shields.io/badge/Легендарные%20облики%20героев-252-F99E1A?style=for-the-badge&labelColor=1F1F1F)
 ![Мифические облики](https://img.shields.io/badge/Мифические%20облики%20героев-7-B53BFF?style=for-the-badge&labelColor=1F1F1F)
 ![Мифическое оружие](https://img.shields.io/badge/Мифические%20облики%20оружия-3-00D4FF?style=for-the-badge&labelColor=1F1F1F)
 ![Рейтинговое оружие](https://img.shields.io/badge/Рейтинговые%20варианты%20оружия-5-00A651?style=for-the-badge&labelColor=1F1F1F)
@@ -20,7 +20,7 @@
 
 | Категория | Количество |
 | :--- | :---: |
-| Легендарные облики героев | **166** |
+| Легендарные облики героев | **252** |
 | Мифические облики героев | **7** |
 | Мифические облики оружия | **3** |
 | Легендарные облики оружия | **1** |
